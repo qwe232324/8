@@ -1,0 +1,5 @@
+{
+  "name": "一个纯中文静态博客系统",
+  "description": "A high-performance, pure frontend static blog engine with Word import, JSON persistence, and smooth micro-interactions.",
+  "requestFramePermissions": []
+}
